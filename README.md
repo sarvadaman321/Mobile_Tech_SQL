@@ -29,6 +29,13 @@ MobileTech Retailers is a US cellphone distributor and retail chain that sells b
 
 ## Files
 - `MOBILE_TECH SOLUTIONS.sql` – SQL queries for all 10 questions
+- `DIM_CUSTOMER.csv` - Stores customer profile information
+- `DIM_DATE.csv` - Stores date dimension for time-based analysis
+- `DIM_LOCATION.csv` - Stores geographic information for each transaction
+- `DIM_MANUFACTURER.csv` - Stores details of all phone manufacturers
+- `DIM_MODEL.csv` - Stores details of all phone models
+- `FACT_TRANSACTIONS.csv` - Central fact table recording every sales transaction
+- `Mobile Tech Retailers_Project.pdf` - Documentation of the Project
 
 ## Skills Used
 SQL, joins, aggregations, subqueries, window functions, star schema
