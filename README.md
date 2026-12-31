@@ -28,7 +28,7 @@ MobileTech Retailers is a US cellphone distributor and retail chain that sells b
 10. For the top 100 customers, what is their yearly average spend, average quantity and year-over-year change?
 
 ## Files
-- `queries.sql` – SQL queries for all 10 questions
+- `MOBILE_TECH SOLUTIONS.sql` – SQL queries for all 10 questions
 
 ## Skills Used
 SQL, joins, aggregations, subqueries, window functions, star schema
