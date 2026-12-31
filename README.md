@@ -17,6 +17,7 @@ MobileTech Retailers is a US cellphone distributor and retail chain that sells b
 
 ## Business Questions
 1. Which states have active customers who have purchased cellphones since 2005?
+<img width="133" height="191" alt="image" src="https://github.com/user-attachments/assets/5adaf2a2-b4ee-4850-81ec-e47acda0d64c" />
 2. Which US state records the highest volume of Samsung cellphone sales?
 3. How many transactions have been made for each phone model, broken down by zip code and state?
 4. Which cellphone model is the most affordable and what is its unit price?
