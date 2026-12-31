@@ -16,16 +16,16 @@ MobileTech Retailers is a US cellphone distributor and retail chain that sells b
 | DIM_DATE | Date, month, quarter, year |
 
 ## Business Questions
-1. Which states have customers who bought cellphones since 2005?
-2. Which US state sells the most Samsung phones?
-3. How many transactions does each model have, by zip code and state?
-4. Which is the cheapest phone model, and what is its price?
-5. What is the average price of each model from the top 5 manufacturers (by units sold)?
-6. Which customers had an average spend above $500 in 2009?
-7. Which models were in the top 5 by units sold in 2008, 2009 and 2010?
-8. Which manufacturer ranked second in sales revenue in 2009 and in 2010?
-9. Which manufacturers had sales in 2010 but none in 2009?
-10. For the top 100 customers, what is their yearly average spend, average quantity and year-over-year change?
+1. Which states have active customers who have purchased cellphones since 2005?
+2. Which US state records the highest volume of Samsung cellphone sales?
+3. How many transactions have been made for each phone model, broken down by zip code and state?
+4. Which cellphone model is the most affordable and what is its unit price?
+5. What is the average selling price per model among the top 5 manufacturers by total units sold?
+6. Which customers had an average spend above $500 in the year 2009, and what was their average spend?
+7. Were there any phone models that consistently ranked in the top 5 by units sold across 2008, 2009, and 2010?
+8. Which manufacturer ranked second in total sales revenue in 2009, and which ranked second in 2010?
+9. Which manufacturers were active in 2010 but had no recorded sales in 2009?
+10. For the top 100 customers by lifetime spend, what is their average annual spend, average quantity per year, and how has their spend changed year-over-year as a percentage?
 
 ## Files
 - `MOBILE_TECH SOLUTIONS.sql` – SQL queries for all 10 questions
